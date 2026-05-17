@@ -1,0 +1,18 @@
+# Backend ignores
+backend/venv/
+backend/__pycache__/
+backend/outputs/
+backend/bin/
+backend/.env
+backend/test_result.txt
+*.mp4
+*.mp3
+*.m4a
+
+# Frontend ignores
+viralai-frontend/node_modules/
+viralai-frontend/.next/
+viralai-frontend/out/
+viralai-frontend/build/
+viralai-frontend/.env*.local
+.DS_Store

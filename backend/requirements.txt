@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+yt-dlp
+moviepy
+openai-whisper
+google-genai
+python-dotenv
+imageio-ffmpeg
